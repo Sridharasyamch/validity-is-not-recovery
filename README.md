@@ -45,7 +45,7 @@ results_recovery/        per-item outputs and summaries for every system
 | Multi-edit, k = 1, 2, 3 | `data/recovery_multi/k{1,2,3}.jsonl` | 909 |
 | Generator-derived | `data/recovery_gendist/`, `data/recovery_gendist_B/` | 4242 |
 | External (PAPYRUS) | `data/recovery_external/papyrus_ext.jsonl` | 31337 |
-| Supervised-training pairs | regenerate with `src/corrupt.py --n 250000` | 777 |
+| Supervised-training pairs | release asset `train_pairs.jsonl.gz` (first 400,000 GuacaMol training strings) | 777 |
 
 The LSTM generator and ranker was trained on the first 500,000 strings of the
 GuacaMol training split and the Transformer on the first 600,000 (5,000 of them for
@@ -77,6 +77,7 @@ download those first (see below). Put the release checkpoints at `runs/lm/best.p
 | Table 1, free LLM loop | `python src/run_recovery_llm.py --benchmark data/recovery/recovery_test.jsonl --condition iterative_rich --k 5 --select min_edit --seed 0 --model Qwen2.5-14B-Instruct` |
 | Table 1, SmiSelf | `python src/run_smiself.py --strict 0 --out_tag smiself_nostrict` (and `--strict 1 --out_tag smiself`) |
 | Table 1, rule-based and SELFIES | `python src/run_recovery.py --benchmark data/recovery/recovery_test.jsonl --method rule` |
+| Table 3, examples | `python src/show_examples.py` |
 | Table 4, real failures | `python src/run_realfail.py`; `python src/run_smiself.py --strict 0 --realfail --out_tag REALFAIL_smiself_nostrict` |
 | Table 5, multi-edit | `python src/corrupt_multi.py --k 2`, then `src/enumerate_repairs.py` |
 | Table 6, two-edit cost | `python src/enumerate_repairs2.py`; `python src/time_oneedit.py` |
@@ -90,7 +91,7 @@ download those first (see below). Put the release checkpoints at `runs/lm/best.p
 |---|---|---|
 | GuacaMol corpora | publicly distributed | [GuacaMol](https://github.com/BenevolentAI/guacamol) |
 | Candidate-set caches (~195 MB) | regenerable | `src/enumerate_repairs.py` |
-| Supervised-training corpus (71 MB) | regenerable | `src/corrupt.py --n 250000 --seed 777` |
+| Supervised-training pairs (71 MB) | size | release asset `train_pairs.jsonl.gz` |
 | Model checkpoints (~128 MB) | size | release assets |
 | SmiSelf / UnCorrupt | third-party | clone into `third_party/`, then set `SMISELF_PATH` / `UNCORRUPT_PATH` |
 
