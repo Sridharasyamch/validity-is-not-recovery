@@ -1,0 +1,8 @@
+{
+  "n": 600,
+  "vocab": 47,
+  "mean_parses_per_item": 4285.1,
+  "mean_seconds_per_item": 0.411,
+  "machine": "arm64",
+  "processes": 1
+}

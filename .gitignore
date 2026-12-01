@@ -1,0 +1,18 @@
+# regenerable: candidate-set caches (src/enumerate_repairs.py)
+data/**/cands_*.jsonl
+data/**/cands2_*.jsonl
+# regenerable: supervised-training corpus (src/corrupt.py --n 250000 --seed 777)
+data/recovery_train/train.jsonl
+# third-party corpora and code
+data/guacamol_*.smiles
+third_party/
+# model checkpoints (release assets)
+runs/
+*.pt
+# build artifacts
+paper/
+paper_vnr/
+*.log
+__pycache__/
+*.pyc
+.DS_Store

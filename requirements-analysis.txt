@@ -1,0 +1,13 @@
+# Versions used for the analysis, figures and RDKit work (Python 3.12.4).
+# The LLM and training runs on GPU use requirements.txt.
+rdkit==2025.9.6
+numpy==2.5.0
+matplotlib==3.10.8
+torch==2.12.1
+selfies==2.2.0
+pillow==10.3.0
+pandas==2.3.3
+scipy==1.17.1
+tqdm==4.66.4
+openai==2.38.0
+python-docx==1.2.0

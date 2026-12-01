@@ -1,0 +1,9 @@
+{
+  "n": 4009,
+  "strict": true,
+  "yield": 0.9092,
+  "median_edit": 21,
+  "mean_edit": 21.465,
+  "median_edit_canonical": 23,
+  "mean_edit_canonical": 24.934
+}

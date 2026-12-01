@@ -1,0 +1,96 @@
+{
+  "train_unique_canonical": 1272851,
+  "lstm_unique_canonical": 499950,
+  "external": {
+    "all": {
+      "n": 1200,
+      "reachable": 829,
+      "answered": 1014,
+      "exact": 725,
+      "exact_answered": 725,
+      "exact_reachable": 725,
+      "exact_unreachable": 0,
+      "unreachable": 371,
+      "tanimoto_given_valid": 0.8882594685916211,
+      "scaffold_given_valid": 0.7741617357001972
+    },
+    "in_split": {
+      "n": 691,
+      "reachable": 479,
+      "answered": 583,
+      "exact": 437,
+      "exact_answered": 437,
+      "exact_reachable": 437,
+      "exact_unreachable": 0,
+      "unreachable": 212,
+      "tanimoto_given_valid": 0.9005799515913728,
+      "scaffold_given_valid": 0.7975986277873071
+    },
+    "outside_split": {
+      "n": 509,
+      "reachable": 350,
+      "answered": 431,
+      "exact": 288,
+      "exact_answered": 288,
+      "exact_reachable": 288,
+      "exact_unreachable": 0,
+      "unreachable": 159,
+      "tanimoto_given_valid": 0.8715939428634185,
+      "scaffold_given_valid": 0.7424593967517401
+    },
+    "lstm_trained_on": {
+      "n": 279,
+      "reachable": 201,
+      "answered": 239,
+      "exact": 186,
+      "exact_answered": 186,
+      "exact_reachable": 186,
+      "exact_unreachable": 0,
+      "unreachable": 78,
+      "tanimoto_given_valid": 0.9133074686384332,
+      "scaffold_given_valid": 0.8158995815899581
+    },
+    "in_split_not_trained_on": {
+      "n": 412,
+      "reachable": 278,
+      "answered": 344,
+      "exact": 251,
+      "exact_answered": 251,
+      "exact_reachable": 251,
+      "exact_unreachable": 0,
+      "unreachable": 134,
+      "tanimoto_given_valid": 0.8917372871313514,
+      "scaffold_given_valid": 0.7848837209302325
+    }
+  },
+  "main_test": {
+    "n": 4200,
+    "in_split": 1,
+    "lstm_trained_on": 0,
+    "transformer_trained_on": 0
+  },
+  "main_dev": {
+    "n": 1800,
+    "in_split": 1,
+    "lstm_trained_on": 0,
+    "transformer_trained_on": 0
+  },
+  "k1": {
+    "n": 600,
+    "in_split": 1,
+    "lstm_trained_on": 1,
+    "transformer_trained_on": 1
+  },
+  "gendist_lstm": {
+    "n": 2000,
+    "in_split": 37,
+    "lstm_trained_on": 16,
+    "transformer_trained_on": 17
+  },
+  "gendist_transformer": {
+    "n": 2000,
+    "in_split": 47,
+    "lstm_trained_on": 28,
+    "transformer_trained_on": 29
+  }
+}
